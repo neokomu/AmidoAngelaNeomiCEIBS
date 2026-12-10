@@ -1,0 +1,47 @@
+@model InventoryMvcApp.Models.Equipment
+
+<div class="row">
+    <div class="col-md-6 mb-3">
+        <label asp-for="AssetTag" class="form-label"></label>
+        <input asp-for="AssetTag" class="form-control" placeholder="LAB-PC-001" />
+        <span asp-validation-for="AssetTag" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="ItemName" class="form-label"></label>
+        <input asp-for="ItemName" class="form-control" />
+        <span asp-validation-for="ItemName" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="Brand" class="form-label"></label>
+        <input asp-for="Brand" class="form-control" />
+        <span asp-validation-for="Brand" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="CategoryId" class="form-label"></label>
+        <select asp-for="CategoryId" class="form-select" asp-items="ViewBag.CategoryId">
+            <option value="">-- Select Category --</option>
+        </select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="UnitCost" class="form-label"></label>
+        <input asp-for="UnitCost" class="form-control" />
+        <span asp-validation-for="UnitCost" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="TotalQuantity" class="form-label"></label>
+        <input asp-for="TotalQuantity" class="form-control" />
+        <span asp-validation-for="TotalQuantity" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3">
+        <label asp-for="DateAcquired" class="form-label"></label>
+        <input asp-for="DateAcquired" class="form-control" />
+        <span asp-validation-for="DateAcquired" class="text-danger"></span>
+    </div>
+    <div class="col-md-6 mb-3 d-flex align-items-end">
+        <div class="form-check">
+            <input asp-for="IsOperational" class="form-check-input" />
+            <label asp-for="IsOperational" class="form-check-label"></label>
+        </div>
+    </div>
+</div>

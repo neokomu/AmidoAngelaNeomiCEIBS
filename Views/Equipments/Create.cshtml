@@ -1,0 +1,16 @@
+@model InventoryMvcApp.Models.Equipment
+@{ ViewData["Title"] = "Add Equipment"; }
+
+<div class="card" style="max-width:800px">
+    <div class="card-header bg-primary text-white">Add Equipment</div>
+    <div class="card-body">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <partial name="_EquipmentFields" />
+            <button type="submit" class="btn btn-success">Save</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

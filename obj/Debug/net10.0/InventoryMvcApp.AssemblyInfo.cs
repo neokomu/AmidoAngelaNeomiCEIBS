@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InventoryMvcApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+303ca90252dcfe4bc41a56593b65c1866cbc0624")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75941105c7153bcc8ec145d8fddbfbee19807e9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("InventoryMvcApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InventoryMvcApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
